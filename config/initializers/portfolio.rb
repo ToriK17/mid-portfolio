@@ -8,6 +8,6 @@ PORTFOLIO = {
   email:      "victoriakafati.dev@gmail.com",
   github:     "https://github.com/ToriK17",
   linkedin:   "https://linkedin.com/in/devtorik17",
-  resume_url: "/Victoria_Kafati_11_26_Resume.pdf",
+  resume_url: "/Victoria_Kafati_Resume.pdf",
   location:   "Remote (US)"
 }.freeze
