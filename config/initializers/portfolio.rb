@@ -1,8 +1,10 @@
 PORTFOLIO = {
   name:       "Tori Kafati",
-  title:      "Software Engineer | Ruby on Rails & Full-Stack Systems",
-  bio:        "I build secure, reliable software and enjoy untangling complex engineering problems. With 6+ years of experience spanning full-stack product development, enterprise cybersecurity, and technical leadership, I focus on maintainable architecture, pragmatic engineering decisions, and developer productivity. " \
-              "Currently exploring how AI-assisted engineering workflows can improve software quality without compromising human judgment.",
+  title:      "Software Engineer | Cybersecurity, Backend & Platform Engineering",
+  bio:        "I build secure, reliable software, solve complex production engineering problems, and develop tools " \
+              "that help other engineers work more effectively. My experience spans Ruby on Rails, enterprise " \
+              "cybersecurity, identity and access management, database performance, and AI-assisted engineering.",
+  focus_areas: ["Cybersecurity", "Ruby on Rails", "PostgreSQL", "Identity & Access", "AI Orchestration"],
   email:      "victoriakafati.dev@gmail.com",
   github:     "https://github.com/ToriK17",
   linkedin:   "https://linkedin.com/in/devtorik17",
